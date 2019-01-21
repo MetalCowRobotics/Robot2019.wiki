@@ -7,6 +7,10 @@ Elevator
 Cargo Manager  
 Hatch Manager  
   
+# Controllers  
+[TalonSRX](TalonSRX)  
+Solenoid 
+  
 # Sensors  
 MAG Encoder  
 [Reed Sensor](ReedSensor)  
