@@ -1,7 +1,7 @@
 Welcome to the Robot2019 wiki!
 
 # Basic systems  
-Master Controls  
+[Master Controls](MasterControls)  
 Drive train  
 Elevator  
 Cargo Manager  
