@@ -11,3 +11,6 @@ Hatch Manager
 MAG Encoder  
 [Reed Sensor](ReedSensor)  
 AMT 102  
+
+# Dashboard  
+[Values](Dashboard Values)
