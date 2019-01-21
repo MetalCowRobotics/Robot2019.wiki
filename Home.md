@@ -9,7 +9,7 @@ Hatch Manager
   
 # Controllers  
 [TalonSRX](TalonSRX)  
-Solenoid 
+[Solenoid](Solnoid)  
   
 # Sensors  
 MAG Encoder  
