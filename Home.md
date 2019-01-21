@@ -13,4 +13,4 @@ MAG Encoder
 AMT 102  
 
 # Dashboard  
-[Values](Dashboard Values)
+[Values](DashboardValues)
