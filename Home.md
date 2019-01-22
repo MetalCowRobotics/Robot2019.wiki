@@ -5,7 +5,7 @@ Welcome to the Robot2019 wiki!
 Drive train  
 Elevator  
 Cargo Manager  
-Hatch Manager  
+Hatch Manager (station and floor mechanism)  
   
 # Controllers  
 [TalonSRX](TalonSRX)  
@@ -18,3 +18,7 @@ AMT 102
 
 # Dashboard  
 [Values](DashboardValues)
+  
+# Autonomous  
+[Tasks](AutonomousTasks)    
+Commands  
