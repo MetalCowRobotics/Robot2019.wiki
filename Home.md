@@ -1,5 +1,7 @@
 Welcome to the Robot2019 wiki!
 
+[Lessons Learned](Lessons Learned)
+
 # Basic systems  
 [Master Controls](MasterControls)  
 Drive train  
