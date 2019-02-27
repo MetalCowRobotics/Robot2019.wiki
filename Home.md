@@ -1,6 +1,6 @@
 Welcome to the Robot2019 wiki!
 
-[Lessons Learned](Lessons Learned)
+[Lessons Learned](LessonsLearned)
 
 # Basic systems  
 [Master Controls](MasterControls)  
