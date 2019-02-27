@@ -1,8 +1,8 @@
 Welcome to the Robot2019 wiki!
 
-[Lessons Learned](LessonsLearned)
-[Create code documentation](codeDocs)
-[Create Controller Maps](controllerMaps)
+[Lessons Learned](LessonsLearned)  
+[Create code documentation](codeDocs)  
+[Create Controller Maps](controllerMaps)  
 
 # Basic systems  
 [Master Controls](MasterControls)  
